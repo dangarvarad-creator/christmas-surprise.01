@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merry Christmas, Dost</title>
+<meta name="claude:search" content="A royal golden Christmas wishes page for friends. Type your name, open a gift to read your own message, and tap the rotating 3D tree to send a wish back.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="intro" class="on">
+  <h1>Merry Christmas</h1>
+  <canvas id="tree" width="380" height="420" aria-label="3D Christmas tree"></canvas>
+  <button class="big" id="santa" aria-label="Santa">🎅</button>
+  <p>Santa pe click karo ✨</p>
+</section>
+
+<section id="box">
+  <h1>Santa’s gift</h1>
+  <button class="big" id="gift" aria-label="Open gift">🎁</button>
+  <p>Gift box kholo 💝</p>
+</section>
+
+<section id="login">
+  <h1>Who are you?</h1>
+  <p>Apna naam likho, andar tumhare liye kuch hai 💌</p>
+  <input id="name" placeholder="Your name" aria-label="Your name" autocomplete="off">
+  <button id="go">Open my message</button>
+  <p id="err" role="alert"></p>
+</section>
+
+<section id="letter">
+  <h1 id="hi"></h1>
+  <div class="frame" id="msg"></div>
+  <button id="again">Back to start</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
